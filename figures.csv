@@ -1,10 +1,10 @@
-﻿그림 번호,파일명,캡션,원본 파일명,생성 스크립트
-그림 1,fig01_swingby_consciousness_top.png,｢스윙바이｣ 의식 작용 종류의 문장별 시계열,swingby_consciousness_top.png,make_fig1_swingby_top.py
-그림 2,fig02_seosul_sentiment_action.png,｢서술의 임무｣ 긍부정 지수와 의식 작용의 Scene별 대응,seosul_sentiment_action.png,make_seosul_sentiment.py
-그림 3,fig03_alarm_consciousness_top.png,｢알람이 울리면｣ 의식 작용 종류의 문장별 시계열,alarm_consciousness_top.png,make_fig4_alarm_top.py
-그림 4,fig04_sensory_act_evolution.png,서술기계 3부작에 걸친 Sensory act의 분포,sensory_act_evolution.png,
-그림 5,fig05_swingby_subject_composition.png,｢스윙바이｣ 서술 대상 범주의 Scene별 구성 변화,swingby_subject_composition.png,make_fig7_swingby_subject.py
-그림 6,fig06_phase_labels_swingby.png,｢스윙바이｣ Scene별 의식 작용 종류 및 서술 대상의 구성비 변화,phase_labels_swingby.png,
-그림 7,fig07_phase_labels_seoulimu.png,｢서술의 임무｣ Scene별 의식 작용 종류 및 서술 대상의 구성비 변화,phase_labels_seoulimu.png,
-그림 8,fig08_phase_labels_alarm.png,｢알람이 울리면｣ Scene별 의식 작용 종류 및 서술 대상의 구성비 변화,phase_labels_alarm.png,
-그림 9,fig09_machine_human_share.png,기계와 인간의 초점자·서술 대상 점유 비율,machine_human_share.png,make_position_share.py
+figure_no,file_ko,file_en,caption_ko,caption_en,original_file,script
+1,fig01_swingby_consciousness_top.png,en/fig01_swingby_consciousness_top_en.png,｢스윙바이｣ 의식 작용 종류의 문장별 시계열,"Conscious activity by sentence in ""Swing-by""",swingby_consciousness_top.png,make_fig1_swingby_top.py
+2,fig02_seosul_sentiment_action.png,en/fig02_seosul_sentiment_action_en.png,｢서술의 임무｣ 긍부정 지수와 의식 작용의 Scene별 대응,"Valence index and conscious activity by scene in ""The Duty of Narration""",seosul_sentiment_action.png,make_seosul_sentiment.py
+3,fig03_alarm_consciousness_top.png,en/fig03_alarm_consciousness_top_en.png,｢알람이 울리면｣ 의식 작용 종류의 문장별 시계열,"Conscious activity by sentence in ""When the Alarm Rings""",alarm_consciousness_top.png,make_fig4_alarm_top.py
+4,fig04_sensory_act_evolution.png,en/fig04_sensory_act_evolution_en.png,서술기계 3부작에 걸친 Sensory act의 분포,Distribution of Sensory act across the trilogy,sensory_act_evolution.png,
+5,fig05_swingby_subject_composition.png,en/fig05_swingby_subject_composition_en.png,｢스윙바이｣ 서술 대상 범주의 Scene별 구성 변화,"Composition of narrated-object categories by scene in ""Swing-by""",swingby_subject_composition.png,make_fig7_swingby_subject.py
+6,fig06_phase_labels_swingby.png,en/fig06_phase_labels_swingby_en.png,｢스윙바이｣ Scene별 의식 작용 종류 및 서술 대상의 구성비 변화,"Conscious activity and composition of narrated objects by scene in ""Swing-by""",phase_labels_swingby.png,
+7,fig07_phase_labels_seoulimu.png,en/fig07_phase_labels_seoulimu_en.png,｢서술의 임무｣ Scene별 의식 작용 종류 및 서술 대상의 구성비 변화,"Conscious activity and composition of narrated objects by scene in ""The Duty of Narration""",phase_labels_seoulimu.png,
+8,fig08_phase_labels_alarm.png,en/fig08_phase_labels_alarm_en.png,｢알람이 울리면｣ Scene별 의식 작용 종류 및 서술 대상의 구성비 변화,"Conscious activity and composition of narrated objects by scene in ""When the Alarm Rings""",phase_labels_alarm.png,
+9,fig09_machine_human_share.jpg,en/fig09_machine_human_share_en.png,기계와 인간의 초점자·서술 대상 점유 비율,Proportions of focalizer and narrated-object positions held by machine and human,machine_human_share.png,make_position_share.py
